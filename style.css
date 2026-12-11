@@ -1,0 +1,65 @@
+:root {
+  --night: #0A101C;
+  --navy: #121C30;
+  --panel: #1B2740;
+  --line: #2A3754;
+  --ink: #F3F1EA;
+  --soft: #C3C8D4;
+  --muted: #8C94A6;
+  --red: #DB2638;
+  --gold: #F5B83D;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 50% -10%, #3A1420 0%, var(--night) 55%) fixed, var(--night);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 44px 16px 64px; }
+a { color: var(--gold); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.hero { display: flex; align-items: center; gap: 18px; margin-bottom: 8px; }
+.hero img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 10px 30px rgba(219,38,56,0.35); }
+.eyebrow { font-weight: 800; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); font-stretch: condensed; }
+h1, h2 { font-family: "New York", "Iowan Old Style", Georgia, serif; }
+h1 { font-size: 44px; line-height: 1.05; font-weight: 900; margin: 2px 0 0; }
+h2 { font-size: 28px; font-weight: 800; margin: 44px 0 12px; }
+h3 { font-size: 18px; font-weight: 700; margin: 26px 0 8px; }
+.lead { font-size: 19px; color: var(--soft); margin: 16px 0 0; }
+.updated { color: var(--muted); margin-top: 6px; }
+.jump { margin-top: 16px; color: var(--muted); }
+.onair { display: inline-block; background: var(--red); color: #fff; font-weight: 800; font-size: 12px; letter-spacing: 3px; padding: 3px 10px; border-radius: 5px; box-shadow: 0 0 16px rgba(219,38,56,0.6); }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.badges span { font-weight: 600; font-size: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; color: var(--soft); }
+.chyron { margin: 24px 0 4px; border-radius: 4px; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.45); }
+.chyron .top { display: flex; }
+.chyron .live { background: var(--red); color: #fff; font-weight: 800; font-size: 12px; letter-spacing: 2px; width: 56px; display: grid; place-items: center; }
+.chyron .name { background: #F6F2EA; color: #12141B; padding: 10px 14px; flex: 1; }
+.chyron .name b { display: block; font-family: "New York", Georgia, serif; font-size: 22px; line-height: 1.2; }
+.chyron .name small { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #5B5E66; }
+.chyron .field { background: var(--navy); color: #fff; font-weight: 800; font-size: 13px; letter-spacing: 0.5px; text-transform: uppercase; padding: 8px 14px; }
+.chyron .tick { background: var(--gold); color: #12141B; font-weight: 700; font-size: 12px; letter-spacing: 0.5px; text-transform: uppercase; padding: 4px 14px; white-space: nowrap; overflow: hidden; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin: 14px 0 20px; }
+.card p { margin: 0; }
+.label { font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); }
+.value { font-size: 19px; font-weight: 700; word-break: break-all; }
+ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+ol.steps li {
+  counter-increment: s; position: relative; padding: 14px 16px 14px 62px; margin-bottom: 12px; color: var(--soft);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+}
+ol.steps li strong { color: var(--ink); }
+ol.steps li::before {
+  content: counter(s); position: absolute; left: 16px; top: 15px; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 800; font-size: 15px; color: #fff; background: var(--red);
+}
+.faq p { margin: 0 0 18px; }
+.faq, section p { color: var(--soft); }
+.faq strong, section strong { color: var(--ink); }
+#privacy { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line); }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+footer p { margin: 4px 0; }
+@media (max-width: 480px) { h1 { font-size: 36px; } .hero img { width: 68px; height: 68px; } .chyron .name b { font-size: 18px; } }
